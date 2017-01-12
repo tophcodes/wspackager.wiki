@@ -1,1 +1,1 @@
-Welcome to the wspackager wiki!
+## Continuous Integration with `wspackager`
