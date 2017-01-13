@@ -1,5 +1,5 @@
 ## Continuous Integration with `wspackager`
-Continuous Integration works well with wspackager as it doesn't require any user-input and can be downloaded directly from npm. The following example is the setup I'm using myself. Feel free to change any of these steps, but this is my solution that works.
+Continuous Integration works well with wspackager as it doesn't require any user-input and can be downloaded directly from npm. The following example is the setup I use myself. Feel free to change any of these steps, but this is my solution that works.
 
 ### Why would I want to automate packaging?
 I host my own package update server for my WCF/WSC libraries on [thunderstorm.padarom.io](https://thunderstorm.padarom.io) running my open-source [package-server library](https://github.com/padarom/thunderstorm). As all of my packages are hosted in public or private Git repositories I wanted the version on my update server to update every time I push a new release to GitHub.
@@ -8,7 +8,7 @@ I host my own package update server for my WCF/WSC libraries on [thunderstorm.pa
 Follow the installation procedures of my [Thunderstorm](https://github.com/padarom/thunderstorm) package to set up your update server and create an FTP user with 
 
 ## 2. Create a .travis.yml file in your package repo
-This is an example .travis.yml that should work the same mine do:
+This is an example .travis.yml that should work the same as mine:
 ```yaml
 language: node_js # We want to run a node.js environment
 before_script: npm install -g wspackager
